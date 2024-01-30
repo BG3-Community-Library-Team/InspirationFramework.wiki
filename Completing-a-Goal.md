@@ -29,3 +29,28 @@ Example:
   }
 }
 ```
+
+An example of this in practice might look like this:
+
+```lua
+ModuleUUID = "2a4c5620-f219-4bbd-a157-04091020ea11"
+GoalIds = {
+  GLO_Criminal_EscapePrison = "5a217ebc-5ba2-4199-9a63-1d1edb78b923"
+}
+
+-- Registering Listener for a Prison Escape - all we need is the character variable here, so null out everything else
+Ext.Osiris.RegisterListener("PROC_CRIME_Prison_Escaped", 7, "after", function (character, _, _, _, _, _, _)
+  -- returns true if our character is in DB_Players
+  if not not next(Osi.DB_Players:Get(character)) then
+    Mods.IF.Api.CompleteGoal({
+      modGuid = ModuleUUID,
+      Goals = {
+        GLO_Criminal_EscapePrison = {
+          GoalId = GoalIds.GLO_Criminal_EscapePrison,
+          CharacterId = character
+        }
+      }
+    })
+  end
+end)
+```
