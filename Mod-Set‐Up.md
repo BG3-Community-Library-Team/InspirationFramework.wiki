@@ -29,7 +29,7 @@ Example:
     </node>
   </region>
 </save>
-
+```
 
 ### BackgroundGoal Entries
 In the same folder as Backgrounds, you'll need a BackgroundGoals.lsx file.
