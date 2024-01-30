@@ -1,5 +1,3 @@
-`TODO: Provide examples of actual listeners`
-
 ## How to Complete a Goal
 Once your Custom background and/or goals have been registered, completing a goal is all that's left. 
 
