@@ -4,6 +4,6 @@
 - [All About Backgrounds](https://github.com/BG3-Community-Library-Team/InspirationFramework/wiki/All-About-Backgrounds)
 
 ## General Use
-- Mod Set-up
+- [Mod Set-up](https://github.com/BG3-Community-Library-Team/InspirationFramework/wiki/Mod-Set%E2%80%90Up)
 - InspirationFrameworkConfig.json
 - Api.CompleteGoal
