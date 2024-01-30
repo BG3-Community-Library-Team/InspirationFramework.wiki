@@ -11,7 +11,7 @@ Your file will look something like this:
       "Id": "UUID of Background Entry",
       "Goals": [
         {
-          "Name": "Identifier for your Background Goal - Convention: Act#_BackgroundName_ShortGoalDescriptor",
+          "Name": "Identifier for your Background Goal - Convention: Act#_BackgroundName_ShortGoalDescriptor or GLO_BackgroundName_ShortGoalDescriptor",
           "Id": "UUID of BackgroundGoals Entry",
           "Global": "Optional. Defaults to Global if not supplied. Should be either Global or GlobalAvatar"
         }
