@@ -1,5 +1,5 @@
 ## Configuration
-Whether you're adding new backgrounds and goals, or new goals for existing backgrounds, you'll need to supply an `InspirationFrameworkConfig.json` file. This file is what allows Inspiration Framework to register custom backgrounds and custom goals into the game.
+Whether you're adding new backgrounds and goals, or new goals for existing backgrounds, you'll need to supply an `InspirationFrameworkConfig.json` file. This file is what allows Inspiration Framework to register custom backgrounds and custom goals into the game. A [Sample Config](https://github.com/BG3-Community-Library-Team/InspirationFramework/blob/main/InspirationFrameworkConfig.sample.json) is provided in the repo.
 
 Your file will look something like this:
 ```json
